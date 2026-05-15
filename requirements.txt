@@ -1,0 +1,7 @@
+customtkinter
+SpeechRecognition
+pyttsx3==2.90
+pywhatkit
+wikipedia
+pyaudio
+pywin32
